@@ -64,6 +64,7 @@ figcaption small{display:block;color:var(--muted);font-weight:400}
 footer{background:var(--spruce);color:var(--on-spruce);padding:3.5rem 0}
 footer h2{margin-bottom:1rem}
 footer a{color:var(--gold)}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:3rem;align-items:start}.lead{display:grid;gap:1rem;background:rgba(255,255,255,.07);padding:1.5rem;border-radius:6px}.lead h3{font-size:1.4rem}.lead label{display:grid;gap:.35rem;font-size:.95rem;font-weight:500}.lead input,.lead textarea{font:400 1rem var(--sans);padding:.7rem .8rem;border:1px solid transparent;border-radius:4px;background:#f4f7f4;color:#1c2b27;width:100%}.lead button{border:0;cursor:pointer;font:700 1rem var(--sans);justify-self:start}.lead button:disabled{opacity:.6;cursor:wait}.lead .status{margin:0;min-height:1.5rem;font-size:.95rem}
 small.note{display:block;margin-top:2rem;opacity:.7;font-size:.85rem}
 </style>
 </head>
@@ -139,11 +140,27 @@ small.note{display:block;margin-top:2rem;opacity:.7;font-size:.85rem}
  <figure class="map"><img src="images/property/google-earth-map.jpg" alt="Satellite map showing the house, Southborough commuter rail station, and the Sudbury River Reservoir" loading="lazy"><figcaption>Where we are<small>The red pin marks the house, a short walk from Southborough station and next to the Sudbury River Reservoir</small></figcaption></figure>
 </div></section>
 
-<footer id="contact"><div class="wrap">
+<footer id="contact"><div class="wrap cgrid">
+ <div>
  <h2>Interested in Unit 3?</h2>
  <p>Unit 3 is available for immediate rent. Send a message to schedule a showing or ask about rent.</p>
  <p><b>116 Southville Road, Southborough, MA 01772</b> (<a href="https://www.google.com/maps/search/?api=1&query=116+Southville+Road+Southborough+MA+01772" target="_blank" rel="noopener">view on map</a>)</p>
  <p><a href="mailto:southville@maxvision.us">southville@maxvision.us</a> &nbsp;|&nbsp; <a href="tel:5086121920">(508) 612-1920</a></p>
+ </div>
+ <form id="lead" class="lead" action="https://api.web3forms.com/submit" method="POST">
+  <h3>Request a showing</h3>
+  <input type="hidden" name="access_key" value="e474c279-fea4-4380-b8d9-a34e29277379">
+  <input type="hidden" name="subject" value="New inquiry: 116 Southville Road">
+  <input type="hidden" name="from_name" value="116 Southville Road website">
+  <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
+  <label>Name<input name="name" required autocomplete="name"></label>
+  <label>Email<input type="email" name="email" required autocomplete="email"></label>
+  <label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
+  <label>Best time to reach you<input name="best_time" required placeholder="e.g. weekdays after 5 pm"></label>
+  <label>Message (optional)<textarea name="message" rows="3"></textarea></label>
+  <button class="btn" type="submit">Send inquiry</button>
+  <p class="status" role="status" aria-live="polite"></p>
+ </form>
 </div></footer>
 
 <script>
@@ -229,7 +246,7 @@ const W=new Set(["u3k3"]);
 const units=[
  {n:'Unit 1',t:'2 bedrooms',d:'A comfortable two-bedroom with in-unit washer and dryer hookups.',rooms:[['Kitchen','kitchen','u1k1'],['Kitchen','kitchen','u1k2'],['Dining area','living','u1din'],['Bedroom 1','bed','u1r1'],['Bedroom 1','bed','u1r2'],['Bedroom 1','bed','u1r3'],['Bedroom 1','bed','u1r4'],['Bathroom','bath','u1b1'],['Bathroom','bath','u1b2'],['Bathroom','bath','u1b3'],['Living room','living'],['Bedroom 2','bed'],['Laundry hookups','laundry']]},
  {n:'Unit 2',t:'3–4 bedrooms',d:'The largest apartment, with three bedrooms plus a flexible fourth room for a bedroom or office.',rooms:[['Kitchen','kitchen','k1'],['Kitchen','kitchen','k2'],['Kitchen','kitchen','k3'],['Kitchen','kitchen','k4'],['Kitchen','kitchen','k5'],['Living room','living','liv'],['Dining room','living','din'],['Bathroom','bath','b1'],['Bathroom','bath','b2'],['Floor plans (1st and 2nd floor)','office','fp'],['Bedroom 1','bed'],['Bedroom 2','bed'],['Bedroom 3','bed'],['Family room / Bedroom 4','office'],['Laundry hookups','laundry']]},
- {n:'Unit 3',a:1,t:'3 bedrooms',d:'A bright three-bedroom with in-unit washer and dryer hookups.',x:{price:"$1,900/month + utilities",sub:"Estimated utilities: electric about $100/mo., gas about $100/mo.",facts:["2/3 bedrooms (one room doesn’t have a closet, so it’s perfect as an office, den, nursery, or a bedroom)","Kitchen recently remodeled","900 sq ft","1 full bath","Single floor on the 3rd level (2 easy-access sets of stairs)","Electric heat, with rooms individually controlled (Mass Save recently insulated the entire building)","Appliances included: gas stove, refrigerator, dishwasher","1 private entrance and 1 common entrance","Storage available in the basement (10x10)"],desc:"This unit was recently updated and has the biggest bedrooms of them all, and they are great! All 2/3 of them are very spacious. It is listed as 2/3 bedrooms because one of the rooms doesn’t have a closet, so it could easily be an office, den, nursery, living or family room, or a bedroom. Many possibilities."},rooms:[['Floor plan (3rd level)','office','u3fp'],['Unit 3 overview video','office','u3vo'],['Kitchen','kitchen','u3k'],['Kitchen','kitchen','u3k2'],['Kitchen panorama','kitchen','u3k3'],['Kitchen video','kitchen','u3vk'],['Living room video','living','u3vl'],['Bathroom','bath','u3b1'],['Bathroom','bath','u3b2'],['Bathroom','bath','u3b3'],['Bathroom','bath','u3b4'],['Bathroom video','bath','u3vb'],['Bedroom 1','bed','u3r1'],['Bedroom 1 video','bed','u3vr1a'],['Bedroom 1 video 2','bed','u3vr1b'],['Bedroom 2','bed','u3r2'],['Bedroom 2 video','bed','u3vr2'],['Bedroom 3','bed','u3r3a'],['Bedroom 3','bed','u3r3b'],['Bedroom 3 video','bed','u3vr3a'],['Bedroom 3 video 2','bed','u3vr3b'],['Bedroom 3 video 3','bed','u3vr3c'],['Laundry hookups','laundry','u3l']]}
+ {n:'Unit 3',a:1,t:'3 bedrooms',d:'A bright three-bedroom with in-unit washer and dryer hookups.',x:{price:"$1,900/month + utilities",sub:"Estimated utilities: electric about $100/mo., gas about $100/mo.",facts:["2/3 bedrooms (one room doesn’t have a closet, so it’s perfect as an office, den, nursery, or a bedroom)","Kitchen recently remodeled","900 sq ft","1 full bath","Single floor on the 3rd level (2 easy-access sets of stairs)","Electric heat, with rooms individually controlled (Mass Save recently insulated the entire building)","Appliances included: gas stove, refrigerator, dishwasher","1 private entrance and 1 common entrance","Storage available in the basement (10x10)"],desc:"This unit was recently updated and has the biggest bedrooms of them all, and they are great! All 2/3 of them are very spacious. It is listed as 2/3 bedrooms because one of the rooms doesn’t have a closet, so it could easily be an office, den, nursery, living or family room, or a bedroom. Many possibilities."},rooms:[['Floor plan (3rd level)','office','u3fp'],['Unit 3 overview video (placeholder)','office','u3vo'],['Kitchen','kitchen','u3k'],['Kitchen','kitchen','u3k2'],['Kitchen panorama','kitchen','u3k3'],['Kitchen video','kitchen','u3vk'],['Living room video','living','u3vl'],['Bathroom','bath','u3b1'],['Bathroom','bath','u3b2'],['Bathroom','bath','u3b3'],['Bathroom','bath','u3b4'],['Bathroom video','bath','u3vb'],['Bedroom 1','bed','u3r1'],['Bedroom 1 video','bed','u3vr1a'],['Bedroom 1 video 2','bed','u3vr1b'],['Bedroom 2','bed','u3r2'],['Bedroom 2 video','bed','u3vr2'],['Bedroom 3','bed','u3r3a'],['Bedroom 3','bed','u3r3b'],['Bedroom 3 video','bed','u3vr3a'],['Bedroom 3 video 2','bed','u3vr3b'],['Bedroom 3 video 3','bed','u3vr3c'],['Laundry hookups','laundry','u3l']]}
 ];
 const tint={living:['#c9d8d0','#a9bfb3'],kitchen:['#e3dcc4','#c9bf9c'],bed:['#cfd6e3','#aab6cf'],bath:['#d3e3e6','#aecbd1'],laundry:['#dcd6e3','#bfb5cf'],office:['#e0d3c9','#cdb7a6']};
 const furn={
@@ -252,6 +269,23 @@ show(2);
 const dlg=document.createElement('dialog');dlg.innerHTML='<img alt="">';document.body.appendChild(dlg);
 dlg.onclick=()=>dlg.close();
 document.addEventListener('click',e=>{if(!e.target.closest('#unit,.prop,.map'))return;if(e.target.tagName==='IMG'){dlg.firstChild.src=e.target.src;dlg.firstChild.alt=e.target.alt;dlg.showModal()}});
+
+const lead=document.getElementById('lead');
+lead.addEventListener('submit',async e=>{
+ e.preventDefault();
+ const st=lead.querySelector('.status'),btn=lead.querySelector('button');
+ const fail='Sorry, that didn\u2019t go through. Please email southville@maxvision.us or call (508) 612-1920.';
+ btn.disabled=true;st.textContent='Sending\u2026';
+ try{
+  const data=Object.fromEntries(new FormData(lead));
+  if(String(data.access_key).includes('YOUR_ACCESS_KEY'))throw new Error('no key');
+  const r=await fetch(lead.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+  const j=await r.json();
+  if(!j.success)throw new Error('failed');
+  lead.reset();st.textContent='Thank you! Your message was sent and we\u2019ll be in touch soon.';
+ }catch(err){st.textContent=fail}
+ btn.disabled=false;
+});
 </script>
 </body>
 </html>

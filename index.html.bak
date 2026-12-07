@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Three-Family Apartments in Southborough, MA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f1;--surface:#fff;--ink:#1c2b27;--muted:#53635e;--spruce:#1f3a33;--on-spruce:#eef3ef;--gold:#d9a441;--line:#d5ddd6;
+--serif:'Young Serif',Georgia,serif;--sans:'Figtree',system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121917;--surface:#1b2623;--ink:#e8eee9;--muted:#9fb0a9;--spruce:#0d1a16;--on-spruce:#eef3ef;--line:#2c3a36}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+header.hero{background:var(--spruce);color:var(--on-spruce);padding:1.2rem 0 4.5rem}
+nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:4rem}
+nav b{font-family:var(--serif);font-weight:400;font-size:1.15rem}
+nav div{display:flex;gap:1.3rem;font-size:.95rem}
+nav a{text-decoration:none;opacity:.85}nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+.hero h1{font-size:clamp(2.4rem,7vw,4.6rem);max-width:13ch}
+.hero p{max-width:46ch;font-size:1.2rem;margin:1.4rem 0 2rem;opacity:.9}
+.btn{display:inline-block;background:var(--gold);color:#1c2b27;font-weight:700;padding:.85rem 1.5rem;border-radius:4px;text-decoration:none}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.facts{display:flex;gap:2.2rem;flex-wrap:wrap;margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.25);font-size:.95rem}
+.facts span{display:block;font-family:var(--serif);font-size:1.5rem}
+section{padding:4.5rem 0}
+section h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:.6rem}
+.lede{color:var(--muted);max-width:56ch;margin:0 0 2rem}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.tabs button{font:700 1rem var(--sans);padding:.7rem 1.2rem;border:1.5px solid var(--spruce);background:transparent;color:var(--ink);border-radius:4px;cursor:pointer}
+@media (prefers-color-scheme:dark){.tabs button{border-color:var(--gold)}}
+.tabs button[aria-selected="true"]{background:var(--spruce);color:var(--on-spruce)}
+.unit-head{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:end;margin-bottom:1.5rem}
+.unit-head p{margin:.4rem 0 0;color:var(--muted)}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tags li{list-style:none;border:1px solid var(--line);background:var(--surface);padding:.3rem .8rem;border-radius:99px;font-size:.9rem}
+.tags{padding:0;margin:0}
+.rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem}
+figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+figure svg{display:block;width:100%;height:auto}
+figure img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;cursor:zoom-in}figure video{display:block;width:100%;aspect-ratio:3/2;object-fit:contain;background:#000}figure.wide{grid-column:span 2}figure.wide img{aspect-ratio:2/1}@media(max-width:560px){figure.wide{grid-column:auto}}figure img.p{aspect-ratio:2/3}figure img[data-k=u3fp]{aspect-ratio:1/1;object-fit:contain;background:#fff}figure img[data-k=fp]{object-fit:contain;background:#fff}dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1100px)}dialog::backdrop{background:rgba(0,0,0,.8)}dialog img{width:100%;height:auto;max-height:90vh;object-fit:contain;display:block;background:#fff}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2.5rem;margin-top:3rem}.about h3{font-size:1.5rem;margin-bottom:.8rem}.about ul{margin:0;padding:0;list-style:none}.about li{padding:.8rem 0;border-bottom:1px solid var(--line)}.about li:first-child{border-top:1px solid var(--line)}
+.prop{display:grid;grid-template-columns:1.5fr 1fr;gap:1.2rem;align-items:start}.prop img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;cursor:zoom-in}.prop .main img{aspect-ratio:3/2}@media(max-width:700px){.prop{grid-template-columns:1fr}}
+.map{margin-top:2.5rem}.map img{display:block;width:100%;height:auto;cursor:zoom-in}
+.st{display:inline-block;margin-left:.4rem;padding:.1rem .6rem;border-radius:99px;font-size:.78rem;font-weight:700;vertical-align:middle}.st.av{background:#2f7d4f;color:#fff}.st.oc{background:#8a948f;color:#fff}.banner{padding:.9rem 1.2rem;border-radius:6px;font-weight:700;margin-bottom:1.5rem}.banner.av{background:#2f7d4f;color:#fff}.banner.oc{background:var(--line);color:var(--ink)}.avail{margin-top:1.5rem;padding:.8rem 1rem;border-left:4px solid var(--gold);background:rgba(255,255,255,.1);max-width:46ch;font-size:1rem}
+.details{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1.5rem;margin-bottom:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem 2.5rem}.price{font-family:var(--serif);font-size:2rem;line-height:1.2}.price small{display:block;font:400 .95rem var(--sans);color:var(--muted);margin-top:.5rem}.desc{margin:1.5rem 0 0}.spec{margin:0;padding:0;list-style:none}.spec li{padding:.45rem 0 .45rem 1.4rem;position:relative}.spec li:before{content:"";position:absolute;left:0;top:1rem;width:.6rem;height:.6rem;border-radius:50%;background:var(--gold)}
+figcaption{padding:.7rem 1rem;font-weight:500}
+figcaption small{display:block;color:var(--muted);font-weight:400}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:3rem}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:1rem 0;border-bottom:1px solid var(--line)}
+.list li:first-child{border-top:1px solid var(--line)}
+.list b{display:block}
+.list span{color:var(--muted)}
+.band{background:var(--surface);border-block:1px solid var(--line)}
+.commute{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.commute div{border-left:4px solid var(--gold);padding-left:1rem}
+.commute h3{font-size:1.3rem;margin-bottom:.4rem}
+.commute p{margin:0;color:var(--muted)}
+footer{background:var(--spruce);color:var(--on-spruce);padding:3.5rem 0}
+footer h2{margin-bottom:1rem}
+footer a{color:var(--gold)}
+small.note{display:block;margin-top:2rem;opacity:.7;font-size:.85rem}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="wrap">
+  <nav><b>Southborough Three-Family</b><div><a href="#property">The property</a><a href="#units">Apartments</a><a href="#town">Southborough</a><a href="#commute">Getting around</a><a href="#contact">Contact</a></div></nav>
+  <h1>Three homes, one New England town.</h1>
+  <p>Spacious apartments at 116 Southville Road in Southborough, Massachusetts, with in-unit laundry hookups and quick access to the highway and the train.</p>
+  <a class="btn" href="#units" onclick="show(2)">Unit 3 is available now</a>
+  <div class="avail"><b>Units 1 and 2 are occupied.</b> Only Unit 3 (3 bedrooms) is available for rent immediately.</div>
+  <div class="facts">
+   <div><span>3</span>apartments</div>
+   <div><span>2–4</span>bedrooms</div>
+   <div><span>2 min</span>walk to commuter rail</div>
+   <div><span>Every unit</span>washer and dryer hookups</div>
+  </div>
+ </div>
+</header>
+
+<section id="property" class="band"><div class="wrap">
+ <h2>The house and yard</h2>
+ <p class="lede">A classic white three-family New England house with black shutters, set on a generous lot with mature trees.</p>
+ <div class="prop">
+  <figure class="main"><img src="images/property/house-front.jpg" alt="Front and side of the white three-family house at 116 Southville Road" loading="lazy"><figcaption>The house<small>Front and side view from Southville Road</small></figcaption></figure>
+  <figure><img src="images/property/backyard.jpg" alt="Backyard with open lawn, pine tree, and woods beyond" loading="lazy"><figcaption>The backyard<small>Open lawn, mature trees, and woods beyond</small></figcaption></figure>
+ </div>
+ <div class="about">
+  <div><h3>About this property</h3><ul>
+   <li><b>Unit 1:</b> Located in the front of the house. Downstairs is the living area, with bedrooms and an office nook upstairs.</li>
+   <li><b>Unit 2:</b> Located in the rear of the house. Downstairs is the living area, with bedrooms and a great room upstairs.</li>
+   <li><b>Unit 3:</b> Located on the third level of the house, with 2 or 3 bedrooms (one room does not have a closet).</li>
+  </ul></div>
+  <div><h3>Conveniently located</h3><ul>
+   <li>2 minute walk to the MBTA commuter rail station</li>
+   <li>A few minutes from Route 9, I-495, and I-90</li>
+   <li>3 minute drive to Hopkinton State Park and beach</li>
+  </ul></div>
+ </div>
+</div></section>
+
+<section id="units"><div class="wrap">
+ <h2>Choose your apartment</h2>
+ <p class="lede">Units 1 and 2 are occupied. <b>Unit 3 is the only apartment available, and it can be rented immediately.</b> Each unit has its own washer and dryer hookups.</p>
+ <div class="tabs" role="tablist" id="tabs"></div>
+ <div id="unit" role="tabpanel" aria-live="polite"></div>
+</div></section>
+
+<section id="town" class="band"><div class="wrap">
+ <div class="split">
+  <div>
+   <h2>Living in Southborough</h2>
+   <p class="lede">A small town in MetroWest with rural roads, conservation land, and a historic center, within easy reach of Boston and Worcester.</p>
+  </div>
+  <ul class="list">
+   <li><b>Town Common and historic center</b><span>A classic New England green with local civic buildings and a walkable feel.</span></li>
+   <li><b>Open space and trails</b><span>Conservation land such as Breakneck Hill and Beals Preserve is close by for walking and fresh air.</span></li>
+   <li><b>Respected schools</b><span>Southborough is home to the public Southborough schools and well-known private schools including Fay and St. Mark's.</span></li>
+   <li><b>Shopping and dining</b><span>Everyday stores and restaurants are along Route 9, with more in nearby Westborough and Framingham.</span></li>
+  </ul>
+ </div>
+</div></section>
+
+<section id="commute"><div class="wrap">
+ <h2>Easy to get anywhere</h2>
+ <p class="lede">Southborough sits between major routes, so commuting by car or train is simple.</p>
+ <div class="commute">
+  <div><h3>Interstate 90</h3><p>The Massachusetts Turnpike gives a direct route east to Boston and west toward Worcester and Springfield.</p></div>
+  <div><h3>Interstate 495</h3><p>Connects north and south around Greater Boston, with links to I-95, I-290, and Route 9.</p></div>
+  <div><h3>MBTA Commuter Rail</h3><p>Southborough station is only a 2-minute walk from the house, with Framingham/Worcester Line trains to Boston's South Station.</p></div>
+ </div>
+
+ <figure class="map"><img src="images/property/google-earth-map.jpg" alt="Satellite map showing the house, Southborough commuter rail station, and the Sudbury River Reservoir" loading="lazy"><figcaption>Where we are<small>The red pin marks the house, a short walk from Southborough station and next to the Sudbury River Reservoir</small></figcaption></figure>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+ <h2>Interested in Unit 3?</h2>
+ <p>Unit 3 is available for immediate rent. Send a message to schedule a showing or ask about rent.</p>
+ <p><b>116 Southville Road, Southborough, MA 01772</b> (<a href="https://www.google.com/maps/search/?api=1&query=116+Southville+Road+Southborough+MA+01772" target="_blank" rel="noopener">view on map</a>)</p>
+ <p><a href="mailto:southville@maxvision.us">southville@maxvision.us</a> &nbsp;|&nbsp; <a href="tel:5086121920">(508) 612-1920</a></p>
+</div></footer>
+
+<script>
+const photos={
+ "b2": "images/unit2/bathroom-2.jpg",
+ "din": "images/unit2/dining-room.jpg",
+ "liv": "images/unit2/living-room.jpg",
+ "b1": "images/unit2/bathroom-1.jpg",
+ "fp": "images/unit2/floor-plans.png",
+ "k1": "images/unit2/kitchen-1.jpg",
+ "k2": "images/unit2/kitchen-2.jpg",
+ "k3": "images/unit2/kitchen-3.jpg",
+ "k4": "images/unit2/kitchen-4.jpg",
+ "k5": "images/unit2/kitchen-5.jpg",
+ "u1k1": "images/unit1/kitchen-1.jpg",
+ "u1k2": "images/unit1/kitchen-2.jpg",
+ "u1din": "images/unit1/dining-area.jpg",
+ "u1b1": "images/unit1/bathroom-1.jpg",
+ "u1b2": "images/unit1/bathroom-2.jpg",
+ "u1b3": "images/unit1/bathroom-3.jpg",
+ "u1r1": "images/unit1/bedroom-1-a.jpg",
+ "u1r2": "images/unit1/bedroom-1-b.jpg",
+ "u1r3": "images/unit1/bedroom-1-c.jpg",
+ "u1r4": "images/unit1/bedroom-1-d.jpg",
+ "u3k": "images/unit3/kitchen-1.jpg",
+ "u3b1": "images/unit3/bathroom-1.jpg",
+ "u3b2": "images/unit3/bathroom-2.jpg",
+ "u3b3": "images/unit3/bathroom-3.jpg",
+ "u3k2": "images/unit3/kitchen-2.jpg",
+ "u3k3": "images/unit3/kitchen-panorama.jpg",
+ "u3r1": "images/unit3/bedroom-1.jpg",
+ "u3r2": "images/unit3/bedroom-2.jpg",
+ "u3r3a": "images/unit3/bedroom-3-a.jpg",
+ "u3r3b": "images/unit3/bedroom-3-b.jpg",
+ "u3l": "images/unit3/laundry-hookups.jpg",
+ "u3b4": "images/unit3/bathroom-4.jpg",
+ "u3fp": "images/unit3/floor-plan.jpg"
+};
+const P=new Set(["u1b1", "u1b2", "u1b3", "u1din", "u1k1", "u1k2", "u1r1", "u1r2", "u1r3", "u1r4", "u3b1", "u3b2", "u3b4"]);
+const V={
+ "u3vb": {
+  "s": "videos/unit3/bathroom.mp4",
+  "p": "images/posters/unit3-bathroom.jpg"
+ },
+ "u3vk": {
+  "s": "videos/unit3/kitchen.mp4",
+  "p": "images/posters/unit3-kitchen.jpg"
+ },
+ "u3vr1a": {
+  "s": "videos/unit3/bedroom-1-a.mp4",
+  "p": "images/posters/unit3-bedroom-1-a.jpg"
+ },
+ "u3vr1b": {
+  "s": "videos/unit3/bedroom-1-b.mp4",
+  "p": "images/posters/unit3-bedroom-1-b.jpg"
+ },
+ "u3vr2": {
+  "s": "videos/unit3/bedroom-2.mp4",
+  "p": "images/posters/unit3-bedroom-2.jpg"
+ },
+ "u3vr3a": {
+  "s": "videos/unit3/bedroom-3-a.mp4",
+  "p": "images/posters/unit3-bedroom-3-a.jpg"
+ },
+ "u3vr3b": {
+  "s": "videos/unit3/bedroom-3-b.mp4",
+  "p": "images/posters/unit3-bedroom-3-b.jpg"
+ },
+ "u3vr3c": {
+  "s": "videos/unit3/bedroom-3-c.mp4",
+  "p": "images/posters/unit3-bedroom-3-c.jpg"
+ },
+ "u3vl": {
+  "s": "videos/unit3/living-room.mp4",
+  "p": "images/posters/unit3-living-room.jpg"
+ },
+ "u3vo": {
+  "s": "videos/unit3/Apt3-Overview.mp4",
+  "p": "images/posters/unit3-overview.jpg"
+ }
+};
+const W=new Set(["u3k3"]);
+const units=[
+ {n:'Unit 1',t:'2 bedrooms',d:'A comfortable two-bedroom with in-unit washer and dryer hookups.',rooms:[['Kitchen','kitchen','u1k1'],['Kitchen','kitchen','u1k2'],['Dining area','living','u1din'],['Bedroom 1','bed','u1r1'],['Bedroom 1','bed','u1r2'],['Bedroom 1','bed','u1r3'],['Bedroom 1','bed','u1r4'],['Bathroom','bath','u1b1'],['Bathroom','bath','u1b2'],['Bathroom','bath','u1b3'],['Living room','living'],['Bedroom 2','bed'],['Laundry hookups','laundry']]},
+ {n:'Unit 2',t:'3–4 bedrooms',d:'The largest apartment, with three bedrooms plus a flexible fourth room for a bedroom or office.',rooms:[['Kitchen','kitchen','k1'],['Kitchen','kitchen','k2'],['Kitchen','kitchen','k3'],['Kitchen','kitchen','k4'],['Kitchen','kitchen','k5'],['Living room','living','liv'],['Dining room','living','din'],['Bathroom','bath','b1'],['Bathroom','bath','b2'],['Floor plans (1st and 2nd floor)','office','fp'],['Bedroom 1','bed'],['Bedroom 2','bed'],['Bedroom 3','bed'],['Family room / Bedroom 4','office'],['Laundry hookups','laundry']]},
+ {n:'Unit 3',a:1,t:'3 bedrooms',d:'A bright three-bedroom with in-unit washer and dryer hookups.',x:{price:"$1,900/month + utilities",sub:"Estimated utilities: electric about $100/mo., gas about $100/mo.",facts:["2/3 bedrooms (one room doesn’t have a closet, so it’s perfect as an office, den, nursery, or a bedroom)","Kitchen recently remodeled","900 sq ft","1 full bath","Single floor on the 3rd level (2 easy-access sets of stairs)","Electric heat, with rooms individually controlled (Mass Save recently insulated the entire building)","Appliances included: gas stove, refrigerator, dishwasher","1 private entrance and 1 common entrance","Storage available in the basement (10x10)"],desc:"This unit was recently updated and has the biggest bedrooms of them all, and they are great! All 2/3 of them are very spacious. It is listed as 2/3 bedrooms because one of the rooms doesn’t have a closet, so it could easily be an office, den, nursery, living or family room, or a bedroom. Many possibilities."},rooms:[['Floor plan (3rd level)','office','u3fp'],['Unit 3 overview video','office','u3vo'],['Kitchen','kitchen','u3k'],['Kitchen','kitchen','u3k2'],['Kitchen panorama','kitchen','u3k3'],['Kitchen video','kitchen','u3vk'],['Living room video','living','u3vl'],['Bathroom','bath','u3b1'],['Bathroom','bath','u3b2'],['Bathroom','bath','u3b3'],['Bathroom','bath','u3b4'],['Bathroom video','bath','u3vb'],['Bedroom 1','bed','u3r1'],['Bedroom 1 video','bed','u3vr1a'],['Bedroom 1 video 2','bed','u3vr1b'],['Bedroom 2','bed','u3r2'],['Bedroom 2 video','bed','u3vr2'],['Bedroom 3','bed','u3r3a'],['Bedroom 3','bed','u3r3b'],['Bedroom 3 video','bed','u3vr3a'],['Bedroom 3 video 2','bed','u3vr3b'],['Bedroom 3 video 3','bed','u3vr3c'],['Laundry hookups','laundry','u3l']]}
+];
+const tint={living:['#c9d8d0','#a9bfb3'],kitchen:['#e3dcc4','#c9bf9c'],bed:['#cfd6e3','#aab6cf'],bath:['#d3e3e6','#aecbd1'],laundry:['#dcd6e3','#bfb5cf'],office:['#e0d3c9','#cdb7a6']};
+const furn={
+ living:'<rect x="40" y="120" width="130" height="42" rx="8" fill="#5d7a6e"/><rect x="40" y="105" width="130" height="22" rx="8" fill="#6f8f82"/><rect x="190" y="140" width="50" height="22" rx="3" fill="#8a6a4a"/><rect x="250" y="60" width="38" height="102" rx="3" fill="#8a6a4a"/>',
+ kitchen:'<rect x="20" y="95" width="280" height="24" fill="#8a8f93"/><rect x="20" y="119" width="280" height="45" fill="#6b747a"/><rect x="200" y="119" width="52" height="45" fill="#aeb5ba"/><rect x="30" y="40" width="110" height="38" fill="#7a8a80"/><rect x="150" y="40" width="110" height="38" fill="#7a8a80"/>',
+ bed:'<rect x="70" y="110" width="170" height="52" rx="6" fill="#6b7fa6"/><rect x="70" y="80" width="170" height="38" rx="6" fill="#8c5f4d"/><rect x="85" y="98" width="45" height="20" rx="6" fill="#f2f2ee"/><rect x="180" y="98" width="45" height="20" rx="6" fill="#f2f2ee"/><rect x="255" y="130" width="35" height="32" fill="#8a6a4a"/>',
+ bath:'<rect x="30" y="118" width="150" height="44" rx="14" fill="#f4f7f8"/><rect x="215" y="100" width="30" height="62" rx="10" fill="#f4f7f8"/><rect x="255" y="125" width="40" height="22" rx="3" fill="#f4f7f8"/><circle cx="270" cy="85" r="18" fill="#9bb7be"/>',
+ laundry:'<rect x="60" y="80" width="80" height="82" rx="4" fill="#e9ecef"/><circle cx="100" cy="125" r="26" fill="#8fa3b5"/><rect x="170" y="80" width="80" height="82" rx="4" fill="#e9ecef"/><circle cx="210" cy="125" r="26" fill="#a9b8c6"/><rect x="66" y="86" width="68" height="10" fill="#cfd5da"/><rect x="176" y="86" width="68" height="10" fill="#cfd5da"/>',
+ office:'<rect x="60" y="112" width="150" height="14" fill="#8a6a4a"/><rect x="70" y="126" width="8" height="36" fill="#6c523a"/><rect x="192" y="126" width="8" height="36" fill="#6c523a"/><rect x="105" y="80" width="60" height="32" rx="3" fill="#2c3a42"/><rect x="230" y="80" width="55" height="82" fill="#8a6a4a"/>'
+};
+function pic(k){const[a,b]=tint[k];return `<svg viewBox="0 0 320 200" role="img" aria-label="Placeholder image"><rect width="320" height="200" fill="${a}"/><rect y="162" width="320" height="38" fill="${b}"/><rect x="135" y="22" width="50" height="50" fill="#f6fafc" stroke="#fff" stroke-width="4" opacity=".9"/>${furn[k]}<text x="160" y="190" text-anchor="middle" font-size="11" fill="#1c2b27" opacity=".6" font-family="sans-serif">Placeholder photo</text></svg>`}
+const tabs=document.getElementById('tabs'),box=document.getElementById('unit');
+function show(i){
+ [...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+ const u=units[i];
+ box.innerHTML=`<div class="banner ${u.a?'av':'oc'}">${u.a?'Available for immediate rent. Contact us to schedule a showing.':'This unit is currently occupied and is not available for rent.'}</div><div class="unit-head"><div><h3>${u.n}: ${u.t}</h3><p>${u.d}</p></div><ul class="tags"><li>Washer and dryer hookups</li><li>${u.t}</li></ul></div>${u.x?`<div class="details"><div><div class="price">${u.x.price}<small>${u.x.sub}</small></div><p class="desc"><b>Description:</b> ${u.x.desc}</p></div><ul class="spec">${u.x.facts.map(f=>`<li>${f}</li>`).join('')}</ul></div>`:''}<div class="rooms">${u.rooms.map(r=>`<figure${W.has(r[2])?' class="wide"':''}>${r[2]&&V[r[2]]?`<video controls muted playsinline preload="metadata" poster="${V[r[2]].p}" src="${V[r[2]].s}"></video>`:r[2]?`<img src="${photos[r[2]]}" alt="${r[0]}" loading="lazy" data-k="${r[2]}"${P.has(r[2])?' class="p"':''}>`:pic(r[1])}<figcaption>${r[0]}${r[2]?'':'<small>Placeholder photo</small>'}</figcaption></figure>`).join('')}</div>`;
+}
+units.forEach((u,i)=>{const b=document.createElement('button');b.role='tab';b.innerHTML=`${u.n} · ${u.t} <span class="st ${u.a?'av':'oc'}">${u.a?'Available now':'Occupied'}</span>`;b.onclick=()=>show(i);tabs.appendChild(b)});
+show(2);
+const dlg=document.createElement('dialog');dlg.innerHTML='<img alt="">';document.body.appendChild(dlg);
+dlg.onclick=()=>dlg.close();
+document.addEventListener('click',e=>{if(!e.target.closest('#unit,.prop,.map'))return;if(e.target.tagName==='IMG'){dlg.firstChild.src=e.target.src;dlg.firstChild.alt=e.target.alt;dlg.showModal()}});
+</script>
+</body>
+</html>
