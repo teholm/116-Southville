@@ -33,3 +33,5 @@ You can also open `index.html` directly in a browser to preview it on your compu
 ## Availability and contact info
 - In the `units` list, a unit with `a:1` shows as "Available now". All other units show as "Occupied".
 - Email and phone are plain text near the bottom of `index.html`.
+
+2026
